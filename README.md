@@ -7,17 +7,50 @@ backend engineering, LLM applications, AI agents, and scalable APIs.
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python, JavaScript, TypeScript, SQL
+### 💻 Languages
 
-**Frontend:** React, Next.js, HTML, CSS
+Python • JavaScript • TypeScript • SQL
 
-**Backend:** Node.js, Express.js, REST APIs
+### 🎨 Frontend
 
-**AI / GenAI:** LangChain, LangGraph, LLMs, RAG, AI Agents, MCP
+React • Next.js • HTML • CSS
 
-**Databases:** PostgreSQL, MongoDB
+### ⚙️ Backend & APIs
 
-**Cloud & Tools:** Azure, Git, GitHub, Docker
+Node.js • Express.js • FastAPI • REST APIs
+
+### 🤖 AI / Generative AI
+
+LangChain • LangGraph • LLMs • RAG • AI Agents • MCP • Groq • Prompt Engineering
+
+### 🧠 Machine Learning
+
+Scikit-learn • Pandas • NumPy • Matplotlib • Seaborn • Logistic Regression • Classification • Regression • ML Fundamentals
+
+### 🗄️ Databases
+
+PostgreSQL • MongoDB • SQL • RDBMS • Database Design
+
+### ☁️ Cloud & Data Engineering
+
+Microsoft Azure • Azure Data Factory • Azure Data Lake Storage Gen2 • Azure SQL • Power BI
+
+### 🏗️ Software Engineering
+
+Data Structures & Algorithms • Object-Oriented Programming • System Design • Software Architecture • API Design • Design Principles
+
+### 🔄 DevOps & Version Control
+
+Git • GitHub • Docker • CI/CD • Linux • Bash
+
+### 📊 Data & Analytics
+
+Data Analysis • Data Cleaning • Data Visualization • Business Analytics • Python Automation
+
+### 🧩 AI Engineering Concepts
+
+Tool Calling • Vector Search • Embeddings • Retrieval Pipelines • Agentic Workflows • Human-in-the-Loop • LLM Evaluation
+
 
 ## 🚀 Featured Projects
 
