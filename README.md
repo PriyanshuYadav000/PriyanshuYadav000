@@ -65,6 +65,5 @@ and web development technologies including Next.js.
 
 ## 📫 Connect With Me
 
-- LinkedIn
-- Portfolio
-- GitHub
+- LinkedIn : www.linkedin.com/in/priyanshu-yadav-337p
+- GitHub : https://github.com/PriyanshuYadav000
