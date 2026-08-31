@@ -15,7 +15,7 @@ I enjoy working across the stack, from building web applications and APIs to dev
 
 **⚙️ Backend Development:** Node.js • Express.js • FastAPI • REST APIs
 
-**🤖 AI & Generative AI:** LangChain • LangGraph • LLMs • RAG • AI Agents • MCP • Groq • Prompt Engineering
+**🤖 AI & Generative AI:** LangChain • LangGraph • LLMs • RAG • AI Agents • MCP • Groq • Hugging Face • OpenAI Codex • Claude Code • Prompt Engineering
 
 **🧠 Machine Learning:** Scikit-learn • Pandas • NumPy • Matplotlib • Seaborn • Classification • Regression • Logistic Regression • ML Fundamentals
 
