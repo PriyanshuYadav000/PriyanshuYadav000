@@ -7,49 +7,30 @@ backend engineering, LLM applications, AI agents, and scalable APIs.
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
+I enjoy working across the stack, from building web applications and APIs to developing AI-powered systems and data-driven solutions.
 
-Python • JavaScript • TypeScript • SQL
+**💻 Languages:** Python • JavaScript • TypeScript • SQL
 
-### 🎨 Frontend
+**🎨 Frontend Development:** React • Next.js • HTML • CSS
 
-React • Next.js • HTML • CSS
+**⚙️ Backend Development:** Node.js • Express.js • FastAPI • REST APIs
 
-### ⚙️ Backend & APIs
+**🤖 AI & Generative AI:** LangChain • LangGraph • LLMs • RAG • AI Agents • MCP • Groq • Prompt Engineering
 
-Node.js • Express.js • FastAPI • REST APIs
+**🧠 Machine Learning:** Scikit-learn • Pandas • NumPy • Matplotlib • Seaborn • Classification • Regression • Logistic Regression • ML Fundamentals
 
-### 🤖 AI / Generative AI
+**🗄️ Databases:** PostgreSQL • MongoDB • SQL • RDBMS • Database Design
 
-LangChain • LangGraph • LLMs • RAG • AI Agents • MCP • Groq • Prompt Engineering
+**☁️ Cloud & Data Engineering:** Microsoft Azure • Azure Data Factory • Azure Data Lake Storage Gen2 • Azure SQL • Power BI
 
-### 🧠 Machine Learning
+**🏗️ Software Engineering:** Data Structures & Algorithms • OOP • System Design • Software Architecture • API Design • Design Principles
 
-Scikit-learn • Pandas • NumPy • Matplotlib • Seaborn • Logistic Regression • Classification • Regression • ML Fundamentals
+**🔄 DevOps & Developer Tools:** Git • GitHub • Docker • CI/CD • Linux • Bash
 
-### 🗄️ Databases
+**📊 Data & Automation:** Data Analysis • Data Cleaning • Data Visualization • Business Analytics • Python Automation
 
-PostgreSQL • MongoDB • SQL • RDBMS • Database Design
+**🧩 AI Engineering:** Tool Calling • Embeddings • Vector Search • Retrieval Pipelines • Agentic Workflows • Human-in-the-Loop • LLM Evaluation
 
-### ☁️ Cloud & Data Engineering
-
-Microsoft Azure • Azure Data Factory • Azure Data Lake Storage Gen2 • Azure SQL • Power BI
-
-### 🏗️ Software Engineering
-
-Data Structures & Algorithms • Object-Oriented Programming • System Design • Software Architecture • API Design • Design Principles
-
-### 🔄 DevOps & Version Control
-
-Git • GitHub • Docker • CI/CD • Linux • Bash
-
-### 📊 Data & Analytics
-
-Data Analysis • Data Cleaning • Data Visualization • Business Analytics • Python Automation
-
-### 🧩 AI Engineering Concepts
-
-Tool Calling • Vector Search • Embeddings • Retrieval Pipelines • Agentic Workflows • Human-in-the-Loop • LLM Evaluation
 
 
 ## 🚀 Featured Projects
